@@ -21,7 +21,7 @@ from pathlib import Path
 
 import ut
 
-FEATURED = ["trafficflowbench-2026", "Refactoring-Swarm-El-equipe", "resist-one-road-out", "vec-leaderboard-insights",
+FEATURED = ["haick-oasis-arena-1st-place", "trafficflowbench-2026", "Refactoring-Swarm-El-equipe", "resist-one-road-out", "vec-leaderboard-insights",
             "ML_AlgorithmsFromScratch", "ooredoo-training-recommender"]
 # public repos owned by an org I co-maintain; the card title shows owner/name, the file is repo-<name>.svg
 FEATURED_EXTERNAL = ["llm-lab-dz/llm-from-scratch", "llm-lab-dz/LLM-FineTune"]

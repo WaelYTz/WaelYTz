@@ -87,6 +87,8 @@ def button(label: str) -> str:
 
 # ───────────────────────── leaderboard log and the Art of War as pixel dialog boxes ─────────────────────────
 LOG = [
+    ("* 2026 - Kaggle - HAICK Oasis Arena - 1st / 11", "Guardians vs Raiders: an LLM help desk and its",
+     "attacker on Qwen3.5-4B. Attack 0.70, next team 0.35."),
     ("* 2026 - Kaggle - IEEE Big Data Cup", "TrafficFlowBench: reconstruct, forecast & explain", "10 freeway corridors. Strictly causal, post-T verified."),
     ("* 2026 - Zindi - Bias Bounty", "Mapping Equity: found 2.88M residents behind a", "single road link. Best Bias Discovery & Documentation entry."),
     ("* 2026 - NeurIPS - Virtual Embryo Challenge", "Leaderboard insights: which metric to improve next,", "and what it is worth in rank."),

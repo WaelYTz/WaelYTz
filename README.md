@@ -52,9 +52,9 @@ wael@github:~$ ./now --status
 
 <p align="center"><img src="assets/ut-h-leaderboard.svg" width="100%" alt="Leaderboard log"/></p>
 
-<p align="center"><img src="assets/ut-leaderboard.svg" width="100%" alt="Leaderboard log: TrafficFlowBench, Zindi Bias Bounty, Virtual Embryo Challenge"/></p>
+<p align="center"><img src="assets/ut-leaderboard.svg" width="100%" alt="Leaderboard log: HAICK Oasis Arena (1st of 11), TrafficFlowBench, Zindi Bias Bounty, Virtual Embryo Challenge"/></p>
 
-<p align="center"><sub>code: <a href="https://github.com/WaelYTz/trafficflowbench-2026">trafficflowbench-2026</a> · <a href="https://github.com/WaelYTz/resist-one-road-out">resist-one-road-out</a> · <a href="https://github.com/WaelYTz/vec-leaderboard-insights">vec-leaderboard-insights</a></sub></p>
+<p align="center"><sub>code: <a href="https://github.com/WaelYTz/haick-oasis-arena-1st-place">haick-oasis-arena-1st-place</a> · <a href="https://github.com/WaelYTz/trafficflowbench-2026">trafficflowbench-2026</a> · <a href="https://github.com/WaelYTz/resist-one-road-out">resist-one-road-out</a> · <a href="https://github.com/WaelYTz/vec-leaderboard-insights">vec-leaderboard-insights</a></sub></p>
 
 <!-- ═══════════════════════════════ ART OF WAR ═══════════════════════════════ -->
 
@@ -90,7 +90,7 @@ wael@github:~$ ./grind --mode technoblade
 ```console
 wael@github:~$ save --slot 0
   * Despite everything, it's still you.
-  * The progress of 3 competitions has been saved.
+  * The progress of 4 competitions has been saved.
   * HP fully restored.
 ```
 
@@ -99,6 +99,7 @@ wael@github:~$ save --slot 0
 <p align="center"><img src="assets/ut-h-projects.svg" width="100%" alt="Projects"/></p>
 
 <p align="center">
+  <a href="https://github.com/WaelYTz/haick-oasis-arena-1st-place"><img src="https://raw.githubusercontent.com/WaelYTz/WaelYTz/output/repo-haick-oasis-arena-1st-place.svg" width="49%" alt="haick-oasis-arena-1st-place"/></a>
   <a href="https://github.com/WaelYTz/trafficflowbench-2026"><img src="https://raw.githubusercontent.com/WaelYTz/WaelYTz/output/repo-trafficflowbench-2026.svg" width="49%" alt="trafficflowbench-2026"/></a>
   <a href="https://github.com/WaelYTz/Refactoring-Swarm-El-equipe"><img src="https://raw.githubusercontent.com/WaelYTz/WaelYTz/output/repo-Refactoring-Swarm-El-equipe.svg" width="49%" alt="Refactoring-Swarm-El-equipe"/></a>
   <a href="https://github.com/WaelYTz/resist-one-road-out"><img src="https://raw.githubusercontent.com/WaelYTz/WaelYTz/output/repo-resist-one-road-out.svg" width="49%" alt="resist-one-road-out"/></a>
