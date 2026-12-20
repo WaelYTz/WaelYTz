@@ -89,6 +89,8 @@ def button(label: str) -> str:
 LOG = [
     ("* 2026 - HAICK - School of AI Algiers - 1st place", "First overall across five AI challenges (77.90),",
      "incl. Oasis Arena: an LLM help desk vs attackers."),
+    ("* 2026 - ENSIA - EXAI National AI Datathon - 2nd", "2nd of 22 overall across seven AI challenges;",
+     "1st in Tarqim and in the secret challenge."),
     ("* 2026 - Kaggle - IEEE Big Data Cup", "TrafficFlowBench: reconstruct, forecast & explain", "10 freeway corridors. Strictly causal, post-T verified."),
     ("* 2026 - Zindi - Bias Bounty", "Mapping Equity: found 2.88M residents behind a", "single road link. Best Bias Discovery & Documentation entry."),
     ("* 2026 - NeurIPS - Virtual Embryo Challenge", "Leaderboard insights: which metric to improve next,", "and what it is worth in rank."),
