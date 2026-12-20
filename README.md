@@ -52,7 +52,7 @@ wael@github:~$ ./now --status
 
 <p align="center"><img src="assets/ut-h-leaderboard.svg" width="100%" alt="Leaderboard log"/></p>
 
-<p align="center"><img src="assets/ut-leaderboard.svg" width="100%" alt="Leaderboard log: HAICK Oasis Arena (1st of 11), TrafficFlowBench, Zindi Bias Bounty, Virtual Embryo Challenge"/></p>
+<p align="center"><img src="assets/ut-leaderboard.svg" width="100%" alt="Leaderboard log: HAICK 2026 (1st place overall), TrafficFlowBench, Zindi Bias Bounty, Virtual Embryo Challenge"/></p>
 
 <p align="center"><sub>code: <a href="https://github.com/WaelYTz/haick-oasis-arena-1st-place">haick-oasis-arena-1st-place</a> · <a href="https://github.com/WaelYTz/trafficflowbench-2026">trafficflowbench-2026</a> · <a href="https://github.com/WaelYTz/resist-one-road-out">resist-one-road-out</a> · <a href="https://github.com/WaelYTz/vec-leaderboard-insights">vec-leaderboard-insights</a></sub></p>
 
