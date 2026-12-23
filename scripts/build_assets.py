@@ -87,13 +87,20 @@ def button(label: str) -> str:
 
 # ───────────────────────── leaderboard log and the Art of War as pixel dialog boxes ─────────────────────────
 LOG = [
-    ("* 2026 - HAICK - School of AI Algiers - 1st place", "First overall across five AI challenges (77.90),",
-     "incl. Oasis Arena: an LLM help desk vs attackers."),
-    ("* 2026 - ENSIA - EXAI National AI Datathon - 2nd", "2nd of 22 overall across seven AI challenges;",
-     "1st in Tarqim and in the secret challenge."),
-    ("* 2026 - Kaggle - IEEE Big Data Cup", "TrafficFlowBench: reconstruct, forecast & explain", "10 freeway corridors. Strictly causal, post-T verified."),
-    ("* 2026 - Zindi - Bias Bounty", "Mapping Equity: found 2.88M residents behind a", "single road link. Best Bias Discovery & Documentation entry."),
-    ("* 2026 - NeurIPS - Virtual Embryo Challenge", "Leaderboard insights: which metric to improve next,", "and what it is worth in rank."),
+    ("* HAICK 2026 - BlackWater - 1st overall", "77.90 across five challenges. For one Oasis Arena agent,",
+     "we chose a 290-token prompt over four fine-tunes."),
+    ("* EXAI 2026 - BlackWater - 2nd overall", "Seven challenges at ENSIA. We took first in Tarqim",
+     "and in the secret challenge."),
+    ("* IEEE Big Data Cup - 51 / 801 - solo", "I deleted the future readings and ran the forecasts",
+     "again. All 160 test windows gave the same predictions."),
+    ("* Kaggle - Computer vision", "UMUD ultrasound challenge                   22 / 689",
+     "Solar filament segmentation              187 / 1,458"),
+    ("* Zindi - Prediction", "Financial stress                            9 / 208",
+     "Climate risk and health                    115 / 917"),
+    ("* One Road Out - Zindi Bias Bounty", "We checked single-exit areas at highest wildfire risk.",
+     "A second link was missing for 17.5% of residents."),
+    ("* NeurIPS - Virtual Embryo Challenge", "800 public scores. Four leaderboards. I built a tool",
+     "to see which metric could move a team up a place."),
 ]
 WAR = [
     ("If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
@@ -120,8 +127,12 @@ def leaderboard() -> str:
     W, lines, y = 940, [], 30
     for head, a, b in LOG:
         lines.append(ut.text(head, 34, y, 2.6, ut.YELLOW)); y += 30
-        lines.append(ut.text("  " + a, 34, y, 2.2, raw=False)); y += 24
-        lines.append(ut.text("  " + b, 34, y, 2.2)); y += 40
+        for line in (a, b):
+            if ut.width("  " + line, 2.2) > W - 68:
+                raise ValueError(f"Leaderboard line too long: {line}")
+            lines.append(ut.text("  " + line, 34, y, 2.2, raw=True))
+            y += 24
+        y += 16
     H = y - 6
     return ut.svg(W, H, ut.box(0, 0, W, H) + "".join(lines), "Leaderboard log")
 
